@@ -22,32 +22,39 @@
                     this.classList.add('is-loaded');
                 }, false);
             }
-        }</script><style>#wk-biblio{--fondo:#14252b;--texto:#ecf0f1;--suave:#a9bcc2;--enlace:#c2e0f4;--linea:#2f4a52;--senda:#d9b36c;background:var(--fondo);color:var(--texto);max-width:900px;margin:0 auto;padding:clamp(18px,4vw,40px);border-radius:12px;line-height:1.55;text-align:left}
-#wk-biblio h2{color:var(--enlace);font-size:1.7rem;margin:0 0 18px}
+        }</script><style>#wk-biblio{max-width:900px;margin:0 auto;color:#ffffff;line-height:1.55;text-align:left}
+#wk-biblio *{box-sizing:border-box}
+#wk-biblio [hidden]{display:none!important}
+#wk-biblio h2{color:#a9cf38 !important;font-size:1.7rem;margin:0 0 18px}
 #wk-biblio h2~h2{margin-top:48px}
 #wk-biblio ul{list-style:none;margin:0;padding:0}
-#wk-biblio li{display:grid;grid-template-columns:4.2rem 1fr;gap:16px;margin:0;padding:18px 0;border-top:1px solid var(--linea)}
-#wk-biblio .a{color:var(--senda);font-weight:700;font-variant-numeric:tabular-nums}
-#wk-biblio a{display:block;color:var(--enlace);font-size:1.05rem;font-weight:600;text-decoration:none;margin:2px 0 4px;overflow-wrap:anywhere}
-#wk-biblio a:hover,#wk-biblio a:focus-visible{text-decoration:underline}
-#wk-biblio .autor{font-size:.82rem;font-weight:700}
-#wk-biblio .fuente{display:block;color:var(--suave);font-size:.86rem}
-@media(max-width:520px){#wk-biblio li{grid-template-columns:1fr;gap:4px}}
-#wk-biblio [hidden]{display:none!important}
-#wk-biblio .wk-buscar{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-bottom:28px}
-#wk-biblio .wk-buscar label{display:flex;flex-direction:column;gap:4px;font-size:.85rem;font-weight:700;flex:1 1 180px}
-#wk-biblio .wk-buscar label:first-child{flex:0 1 120px}
-#wk-biblio .wk-buscar input,#wk-biblio .wk-buscar select,#wk-biblio .wk-buscar button{font:inherit;font-size:1rem;height:42px;padding:0 10px;border-radius:6px;border:1px solid var(--linea);background:#fff;color:#14252b}
-#wk-biblio .wk-buscar button{cursor:pointer;font-weight:600}
-#wk-biblio .wk-total{margin:0;flex-basis:100%;font-size:.86rem;color:var(--suave)}
+#wk-biblio li{display:grid;grid-template-columns:4.2rem 1fr;gap:16px;margin:0;padding:18px 0;border-top:1px solid #625c5a}
 #wk-biblio li::before,#wk-biblio li::marker{content:none}
-#wk-biblio *{box-sizing:border-box}
-#wk-biblio select{appearance:auto;width:100%;margin:0;line-height:normal}
-#wk-biblio input{width:100%;margin:0;line-height:normal}
-#wk-biblio .wk-buscar button{width:auto;margin:0;line-height:normal;box-shadow:none;text-transform:none}</style><script>(function () {
+#wk-biblio li .a{color:#f2b06d !important;font-weight:700;font-variant-numeric:tabular-nums}
+#wk-biblio li a{display:block;color:#e8c85e !important;font-size:1.05rem;font-weight:600;text-decoration:none;margin:2px 0 4px;overflow-wrap:anywhere}
+#wk-biblio li a:hover,#wk-biblio li a:focus-visible{text-decoration:underline}
+#wk-biblio li .autor{color:#ffffff !important;font-size:.82rem;font-weight:700}
+#wk-biblio li .fuente{display:block;color:#ffffff !important;font-size:.85rem}
+#wk-biblio .wk-buscar{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-bottom:28px}
+#wk-biblio .wk-buscar label{display:flex;flex-direction:column;gap:4px;flex:1 1 180px;color:#ffffff !important;font-size:.85rem;font-weight:700}
+#wk-biblio .wk-buscar label:first-child{flex:0 1 120px}
+#wk-biblio .wk-buscar input,#wk-biblio .wk-buscar select{width:100%;height:42px;margin:0;padding:0 10px;font:inherit;font-size:1rem;line-height:normal;background:#ffffff !important;color:#2b2a2a !important;border:1px solid #625c5a;border-radius:6px}
+#wk-biblio .wk-buscar select{appearance:auto}
+#wk-biblio .wk-buscar button{width:auto;height:42px;margin:0;padding:0 14px;font:inherit;font-size:1rem;font-weight:600;line-height:normal;background:#4c4847 !important;color:#e8c85e !important;border:1px solid #e8c85e;border-radius:6px;box-shadow:none;text-transform:none;cursor:pointer}
+#wk-biblio .wk-total{margin:0;flex-basis:100%;color:#ffffff !important;font-size:.86rem}
+@media(max-width:520px){#wk-biblio li{grid-template-columns:1fr;gap:4px}}</style><style>#wk-enlaces{max-width:900px;margin:0 auto;text-align:left}
+#wk-enlaces h2{color:#a9cf38 !important;font-size:1.3rem;margin:32px 0 12px}
+#wk-enlaces h2:first-child{margin-top:0}
+#wk-enlaces ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;list-style:none;margin:0;padding:0}
+#wk-enlaces li{display:flex;margin:0;padding:0}
+#wk-enlaces li::before,#wk-enlaces li::marker{content:none}
+#wk-enlaces li a{display:block;width:100%;padding:18px;background:#4c4847;border:1px solid #625c5a;border-radius:8px;text-decoration:none;box-shadow:none;color:#ffffff !important;font-size:.8rem !important;line-height:1.45}
+#wk-enlaces li a:hover,#wk-enlaces li a:focus-visible{background:#565150;border-color:#e8c85e}
+#wk-enlaces li a strong{display:block;color:#e8c85e !important;font-size:1.05rem !important;line-height:1.35;margin-bottom:8px}
+#wk-enlaces li a span{display:block;color:#ffffff !important;font-size:.8rem !important}</style><script>(function () {
   var raiz = document.getElementById("wk-biblio");
-  if (!raiz) return; // por si el script se carga en otras páginas
-  // El buscador se crea aquí para que el editor no pueda alterarlo
+  if (!raiz) return; // en las demás páginas no hace nada
+
   var caja = document.createElement("div");
   caja.className = "wk-buscar";
   caja.setAttribute("role", "search");
@@ -57,6 +64,7 @@
     '<button type="button" class="wk-limpiar">Borrar filtros</button>' +
     '<p class="wk-total" aria-live="polite"></p>';
   raiz.insertBefore(caja, raiz.firstChild);
+
   var anio = raiz.querySelector(".wk-anio");
   var autor = raiz.querySelector(".wk-autor");
   var clave = raiz.querySelector(".wk-clave");
@@ -107,13 +115,268 @@
     filtrar();
   });
   filtrar();
-})();</script><style>#wk-enlaces{max-width:900px;margin:0 auto;text-align:left}
-#wk-enlaces h2{color:#a9cf38 !important;font-size:1.3rem;margin:32px 0 12px}
-#wk-enlaces h2:first-child{margin-top:0}
-#wk-enlaces ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;list-style:none;margin:0;padding:0}
-#wk-enlaces li{display:flex;margin:0;padding:0}
-#wk-enlaces li::before,#wk-enlaces li::marker{content:none}
-#wk-enlaces li a{display:block;width:100%;padding:18px;background:#4c4847;border:1px solid #625c5a;border-radius:8px;text-decoration:none;box-shadow:none;color:#ffffff !important;font-size:.8rem !important;line-height:1.45}
-#wk-enlaces li a:hover,#wk-enlaces li a:focus-visible{background:#565150;border-color:#e8c85e}
-#wk-enlaces li a strong{display:block;color:#e8c85e !important;font-size:1.05rem !important;line-height:1.35;margin-bottom:8px}
-#wk-enlaces li a span{display:block;color:#ffffff !important;font-size:.8rem !important}</style></body></html>
+})();</script><style>#wk-biblio .wk-buscar{align-items:flex-end !important}
+#wk-biblio .wk-buscar label{margin:0 !important;padding:0 !important}
+#wk-biblio .wk-buscar input,#wk-biblio .wk-buscar select,#wk-biblio .wk-buscar button{height:42px !important;min-height:0 !important;margin:0 !important}
+#wk-biblio .wk-buscar button{align-self:flex-end !important;position:static !important}</style><style>#wk-noticias{max-width:900px;margin:0 auto;color:#fff;line-height:1.5;text-align:left}
+#wk-noticias *{box-sizing:border-box}
+#wk-noticias [hidden]{display:none!important}
+#wk-noticias .filtros{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-bottom:24px}
+#wk-noticias label{display:flex;flex-direction:column;gap:4px;flex:1 1 130px;margin:0;padding:0;font-size:.85rem;font-weight:700;color:#fff}
+#wk-noticias input,#wk-noticias select,#wk-noticias button{height:42px!important;min-height:0!important;margin:0!important;padding:0 10px;font:inherit;font-size:1rem;line-height:normal;border-radius:6px;box-shadow:none}
+#wk-noticias input,#wk-noticias select{width:100%;background:#fff;color:#2b2a2a;border:1px solid #625c5a}
+#wk-noticias select{appearance:auto}
+#wk-noticias button{width:auto;background:#4c4847;color:#e8c85e;border:1px solid #e8c85e;font-weight:600;text-transform:none;cursor:pointer}
+#wk-noticias .total{flex-basis:100%;margin:0;font-size:.85rem}
+#wk-noticias ul{list-style:none;margin:0;padding:0}
+#wk-noticias li{display:grid;grid-template-columns:6.5rem 1fr;gap:16px;margin:0;padding:18px 0;border-top:1px solid #625c5a}
+#wk-noticias li::before,#wk-noticias li::marker{content:none}
+#wk-noticias .fecha{color:#f2b06d;font-weight:700;font-size:.9rem;font-variant-numeric:tabular-nums}
+#wk-noticias li a{display:block;color:#e8c85e;font-size:1.05rem;font-weight:700;text-decoration:none}
+#wk-noticias li a:hover,#wk-noticias li a:focus-visible{text-decoration:underline}
+#wk-noticias .fuente{display:block;margin-top:4px;color:#fff;font-size:.8rem}
+@media(max-width:520px){#wk-noticias li{grid-template-columns:1fr;gap:4px}}</style><script>(function () {
+  var fechaRe = /^\s*(\d{2})\/(\d{2})\/(\d{4})/;
+  var noticias = [], originales = [];
+
+  // Lee los párrafos con fecha, enlace y "Fuente:"
+  Array.prototype.forEach.call(document.querySelectorAll("p"), function (p) {
+    var f = p.textContent.match(fechaRe), a = p.querySelector("a[href]");
+    var partes = p.textContent.split("Fuente:");
+    if (!f || !a || partes.length < 2) return;
+    originales.push(p);
+    noticias.push({
+      fecha: f[1] + "/" + f[2] + "/" + f[3], orden: f[3] + f[2] + f[1],
+      anio: f[3], mes: f[2], url: a.href, titulo: a.textContent.trim(),
+      fuente: partes.pop().trim().replace(/\.$/, "")
+    });
+  });
+  if (!noticias.length) return; // en otras páginas no hace nada
+
+  function crear(etiqueta, clase, texto) {
+    var e = document.createElement(etiqueta);
+    if (clase) e.className = clase;
+    if (texto) e.textContent = texto;
+    return e;
+  }
+  function normal(t) {
+    return t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  }
+
+  var caja = crear("div");
+  caja.id = "wk-noticias";
+  caja.innerHTML = '<div class="filtros" role="search">' +
+    '<label>Año<select class="anio"><option value="">Todos</option></select></label>' +
+    '<label>Mes<select class="mes"><option value="">Todos</option></select></label>' +
+    '<label>Fuente<select class="medio"><option value="">Todas</option></select></label>' +
+    '<label>Palabras clave<input type="search" class="clave" placeholder="Ej.: vías pecuarias"></label>' +
+    '<button type="button">Borrar filtros</button>' +
+    '<p class="total" aria-live="polite"></p></div><ul></ul>';
+  originales[0].parentNode.insertBefore(caja, originales[0]);
+
+  var anio = caja.querySelector(".anio"), mes = caja.querySelector(".mes");
+  var medio = caja.querySelector(".medio"), clave = caja.querySelector(".clave");
+  var total = caja.querySelector(".total"), lista = caja.querySelector("ul");
+
+  // Las más recientes primero
+  noticias.sort(function (a, b) { return b.orden.localeCompare(a.orden); });
+  noticias.forEach(function (n) {
+    var li = crear("li"), cuerpo = crear("div"), a = crear("a", "", n.titulo);
+    a.href = n.url; a.target = "_blank"; a.rel = "nofollow noopener noreferrer";
+    cuerpo.appendChild(a);
+    cuerpo.appendChild(crear("span", "fuente", "Fuente: " + n.fuente));
+    li.appendChild(crear("span", "fecha", n.fecha));
+    li.appendChild(cuerpo);
+    lista.appendChild(li);
+    n.li = li;
+  });
+
+  // Quita los párrafos antiguos y los bloques que queden vacíos
+  originales.forEach(function (p) {
+    var padre = p.parentNode;
+    padre.removeChild(p);
+    while (padre && padre.tagName === "DIV" && !padre.textContent.trim() && !padre.querySelector("img,iframe,video")) {
+      var abuelo = padre.parentNode;
+      abuelo.removeChild(padre);
+      padre = abuelo;
+    }
+  });
+
+  function opciones(select, valores) {
+    valores.filter(function (v, i) { return valores.indexOf(v) === i; })
+      .forEach(function (v) { select.add(new Option(v, v)); });
+  }
+  opciones(anio, noticias.map(function (n) { return n.anio; }));
+  opciones(medio, noticias.map(function (n) { return n.fuente; }).sort(function (a, b) { return a.localeCompare(b, "es"); }));
+  ["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"]
+    .forEach(function (m, i) { mes.add(new Option(m, ("0" + (i + 1)).slice(-2))); });
+
+  function filtrar() {
+    var palabras = normal(clave.value).split(/\s+/), cuantas = 0;
+    noticias.forEach(function (n) {
+      var ver = (!anio.value || n.anio === anio.value) &&
+        (!mes.value || n.mes === mes.value) &&
+        (!medio.value || n.fuente === medio.value) &&
+        palabras.every(function (p) { return normal(n.titulo).indexOf(p) !== -1; });
+      n.li.hidden = !ver;
+      if (ver) cuantas++;
+    });
+    total.textContent = cuantas === 0 ? "No hay noticias con esos filtros."
+      : cuantas + (cuantas === 1 ? " noticia" : " noticias");
+  }
+  [anio, mes, medio].forEach(function (s) { s.addEventListener("change", filtrar); });
+  clave.addEventListener("input", filtrar);
+  caja.querySelector("button").addEventListener("click", function () {
+    anio.value = mes.value = medio.value = clave.value = "";
+    filtrar();
+  });
+  filtrar();
+})();</script><style>#wk-inv{max-width:900px;margin:0 auto;color:#fff;line-height:1.5;text-align:left}
+#wk-inv *{box-sizing:border-box}
+#wk-inv [hidden]{display:none!important}
+#wk-inv .filtros{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-bottom:20px}
+#wk-inv label{display:flex;flex-direction:column;gap:4px;flex:1 1 150px;margin:0;padding:0;font-size:.85rem;font-weight:700;color:#fff}
+#wk-inv input,#wk-inv select,#wk-inv button{height:42px!important;min-height:0!important;margin:0!important;padding:0 10px;font:inherit;font-size:1rem;line-height:normal;border-radius:6px;box-shadow:none}
+#wk-inv input,#wk-inv select{width:100%;background:#fff;color:#2b2a2a;border:1px solid #625c5a}
+#wk-inv select{appearance:auto}
+#wk-inv button{width:auto;background:#4c4847;color:#e8c85e;border:1px solid #e8c85e;font-weight:600;text-transform:none;cursor:pointer}
+#wk-inv .total{flex-basis:100%;margin:0;font-size:.85rem}
+#wk-inv h2{color:#a9cf38;font-size:1.5rem;margin:32px 0 8px}
+#wk-inv h3{color:#f2b06d;font-size:1.15rem;margin:20px 0 6px}
+#wk-inv ul{list-style:none;margin:0;padding:0}
+#wk-inv li{display:grid;grid-template-columns:13rem 1fr 4.5rem;gap:14px;margin:0;padding:10px 0;border-top:1px solid #625c5a;font-size:.95rem}
+#wk-inv li::before,#wk-inv li::marker{content:none}
+#wk-inv li a{color:#e8c85e;text-decoration:none}
+#wk-inv li a:hover,#wk-inv li a:focus-visible{text-decoration:underline}
+#wk-inv .anio-dato{font-size:.8rem;text-align:right}
+@media(max-width:560px){#wk-inv li{grid-template-columns:1fr;gap:2px}#wk-inv .anio-dato{text-align:left}}</style><script>(function () {
+  // AÑOS: sustituye 9999 por el año de aprobación de cada inventario
+  var ANIOS = {
+    // Almería
+    "Abrucena":9999, "Antas":9999, "Balanegra":9999, "Benahadux":9999, "Cantoria":9999, "Carboneras":9999, "Cuevas del Almanzora":9999, "Huércal Overa":9999, "Las Tres Villas":9999, "Laujar de Andarax":9999, "Los Gallardos":9999, "Lubrín":9999, "Puente Genil":9999, "Pulpí":9999, "Rioja":9999, "Turrillas":9999, "Vícar":9999,
+    // Cádiz
+    "Arcos de la Frontera":9999, "Benaocaz":9999, "Jimena de la Frontera":9999, "Provincia de Cádiz":9999, "Rota":9999, "Ubrique":9999, "Villaluenga del Rosario":9999, "Zahara de la Sierra":9999,
+    // Córdoba
+    "Aguilar de la Frontera":9999, "Añora":9999, "Adamuz":9999, "Benamejí":9999, "Cabra":9999, "Cañete de las Torres":9999, "Carcabuey":9999, "Conquista":9999, "Córdoba":9999, "El Viso":9999, "Espejo":9999, "Hornachuelos":9999, "La Granjuela":9999, "La Rambla":9999, "Pedro Abad":9999, "Torrecampo":9999, "Valsequillo":9999, "Villafranco de Córdoba":9999,
+    // Huelva
+    "Alájar":9999, "Almonaster la Real":9999, "Beas":9999, "Bonares":9999, "Jabugo":9999, "San Bartolomé de la Torre":9999, "Santa Ana la Real":9999, "Santa Bárbara de Casa":9999, "Valverde del Camino":9999, "Villalba del Alcor":9999, "Villarrasa":9999,
+    // Jaén
+    "Arjona":9999, "Baños de la Encina":9999, "Belmez de la Moraleda":9999, "Castilllo del Locubín":9999, "Chilluévar":9999, "Escañuela":9999, "Frailes":9999, "Jaén":9999, "Jódar":9999, "Linares":9999, "Lopera":9999, "Noalejo":9999, "Torreblascopedro":9999, "Torres":9999, "Villanueva de la Reina":9999,
+    // Málaga
+    "Alfarnate":9999, "Álora":9999, "Arriate":9999, "Benadalid":9999, "Benamargosa":9999, "Canillas de Albaida":9999, "Coín":9999, "Istán":9999, "Monda":9999, "Montecorto":9999, "Provincia de Málaga":9999, "Ronda":9999, "Vélez-Málaga":9999, "Yunquera":9999,
+    // Sevilla
+    "Alanís":9999, "Albaida del Aljarafe":9999, "Alcalá de Guadaíra":9999, "Alcolea del Río":9999, "Benacazón":9999, "Bollullos de la Mitación":9999, "Carrión de los Céspedes":9999, "Cazalla de la Sierra":9999, "Coria del Río":9999, "Dos Hermanas":9999, "El Cuervo de Sevilla":9999, "El Viso del Alcor":9999, "Estepa":9999, "Gerena":9999, "La Puebla del Río":9999, "Las Navas de la Concepción":9999, "Lebrija":9999, "Lora del Río":9999, "Mairena del Alcor":9999, "Mairena del Aljarafe":9999, "Paradas":9999, "Peñaflor":9999, "Umbrete":9999,
+    // Castilla-La Mancha
+    "Albacete":9999, "Almandrones":9999, "El Recuenco":9999, "Ajofrín":9999, "Mazarambroz":9999, "Toledo":9999,
+    // Cataluña y Comunidad Valenciana
+    "Vilassar de Dalt":9999, "Catllar":9999, "Vendrell":9999, "l'Eliana":9999
+  };
+
+  var cabecera = /^(ANDALUCÍA|ARAGÓN|ASTURIAS|BALEARES|CANARIAS|CANTABRIA|CASTILLA[ -]LA MANCHA|CASTILLA Y LEÓN|CATALUÑA|COMUNIDAD VALENCIANA|EXTREMADURA|GALICIA|LA RIOJA|COMUNIDAD DE MADRID|REGIÓN DE MURCIA|NAVARRA|PAÍS VASCO)$/;
+  var inicio = Array.prototype.filter.call(document.querySelectorAll("p"), function (p) {
+    return cabecera.test(p.textContent.trim());
+  })[0];
+  if (!inicio) return; // en otras páginas no hace nada
+  var raiz = inicio.parentNode;
+
+  // Lee la lista actual
+  var datos = [], comunidad = "", provincia = "";
+  Array.prototype.forEach.call(raiz.querySelectorAll("p, li"), function (e) {
+    var t = e.textContent.replace(/\s+/g, " ").trim();
+    if (e.tagName === "P") {
+      if (cabecera.test(t)) comunidad = t;
+      else if (/^Provincia de /.test(t)) provincia = t.replace("Provincia de ", "");
+      return;
+    }
+    if (!provincia || t.indexOf(":") < 0) return;
+    var municipio = t.split(":")[0].trim(), a = e.querySelector("a[href]");
+    var enPagina = t.match(/\((\d{4})\)\.?$/); // año escrito en la propia línea
+    datos.push({
+      comunidad: comunidad, provincia: provincia, municipio: municipio,
+      url: a ? a.getAttribute("href") : "", titulo: a ? a.textContent.trim() : "Sin enlace disponible",
+      anio: String(enPagina ? enPagina[1] : ANIOS[municipio] || 9999)
+    });
+  });
+  if (!datos.length) return;
+
+  function crear(etiqueta, texto, clase) {
+    var e = document.createElement(etiqueta);
+    if (texto) e.textContent = texto;
+    if (clase) e.className = clase;
+    return e;
+  }
+  function normal(t) {
+    return t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  }
+  function textoAnio(a) { return a === "9999" ? "Sin año" : a; }
+
+  var caja = crear("div");
+  caja.id = "wk-inv";
+  caja.innerHTML = '<div class="filtros" role="search">' +
+    '<label>Comunidad Autónoma<select class="com"></select></label>' +
+    '<label>Provincia<select class="pro"></select></label>' +
+    '<label>Municipio<input type="search" class="mun" placeholder="Ej.: Ubrique"></label>' +
+    '<label>Año<select class="anio"></select></label>' +
+    '<button type="button">Borrar filtros</button>' +
+    '<p class="total" aria-live="polite"></p></div><div class="lista"></div>';
+
+  // Oculta la lista original y coloca la nueva
+  raiz.insertBefore(caja, inicio);
+  for (var s = caja.nextElementSibling; s; s = s.nextElementSibling) {
+    if (/^(P|UL|DIV|HR|BR)$/.test(s.tagName)) s.style.display = "none";
+  }
+
+  var com = caja.querySelector(".com"), pro = caja.querySelector(".pro");
+  var mun = caja.querySelector(".mun"), anio = caja.querySelector(".anio");
+  var lista = caja.querySelector(".lista"), total = caja.querySelector(".total");
+
+  function opciones(select, valores, primera) {
+    select.innerHTML = "";
+    select.add(new Option(primera, ""));
+    valores.filter(function (v, i) { return valores.indexOf(v) === i; })
+      .forEach(function (v) { select.add(new Option(select === anio ? textoAnio(v) : v, v)); });
+  }
+  function provincias() {
+    opciones(pro, datos.filter(function (d) { return !com.value || d.comunidad === com.value; })
+      .map(function (d) { return d.provincia; }), "Todas");
+  }
+  opciones(com, datos.map(function (d) { return d.comunidad; }), "Todas");
+  opciones(anio, datos.map(function (d) { return d.anio; }).sort().reverse(), "Todos");
+  provincias();
+
+  function pintar() {
+    var ultimaCom = "", ultimaPro = "", ul, cuantos = 0;
+    lista.innerHTML = "";
+    datos.forEach(function (d) {
+      if ((com.value && d.comunidad !== com.value) || (pro.value && d.provincia !== pro.value) ||
+          (anio.value && d.anio !== anio.value) || normal(d.municipio).indexOf(normal(mun.value.trim())) < 0) return;
+      if (d.comunidad !== ultimaCom) {
+        lista.appendChild(crear("h2", d.comunidad));
+        ultimaCom = d.comunidad; ultimaPro = "";
+      }
+      if (d.provincia !== ultimaPro) {
+        lista.appendChild(crear("h3", "Provincia de " + d.provincia));
+        ul = lista.appendChild(crear("ul"));
+        ultimaPro = d.provincia;
+      }
+      var li = ul.appendChild(crear("li")), enlace = crear(d.url ? "a" : "span", d.titulo);
+      if (d.url) { enlace.href = d.url; enlace.target = "_blank"; enlace.rel = "noopener noreferrer"; }
+      li.appendChild(crear("strong", d.municipio));
+      li.appendChild(enlace);
+      li.appendChild(crear("span", textoAnio(d.anio), "anio-dato"));
+      cuantos++;
+    });
+    total.textContent = cuantos === 0 ? "No hay inventarios con esos filtros."
+      : cuantos + (cuantos === 1 ? " resultado" : " resultados");
+  }
+  com.addEventListener("change", function () { provincias(); pintar(); });
+  pro.addEventListener("change", pintar);
+  anio.addEventListener("change", pintar);
+  mun.addEventListener("input", pintar);
+  caja.querySelector("button").addEventListener("click", function () {
+    com.value = mun.value = anio.value = "";
+    provincias();
+    pintar();
+  });
+  pintar();
+})();</script></body></html>
