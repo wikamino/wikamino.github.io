@@ -22,4 +22,89 @@
                     this.classList.add('is-loaded');
                 }, false);
             }
-        }</script></body></html>
+        }</script><style>#wk-biblio{--fondo:#14252b;--texto:#ecf0f1;--suave:#a9bcc2;--enlace:#c2e0f4;--linea:#2f4a52;--senda:#d9b36c;background:var(--fondo);color:var(--texto);max-width:900px;margin:0 auto;padding:clamp(18px,4vw,40px);border-radius:12px;line-height:1.55;text-align:left}
+#wk-biblio h2{color:var(--enlace);font-size:1.7rem;margin:0 0 18px}
+#wk-biblio h2~h2{margin-top:48px}
+#wk-biblio ul{list-style:none;margin:0;padding:0}
+#wk-biblio li{display:grid;grid-template-columns:4.2rem 1fr;gap:16px;margin:0;padding:18px 0;border-top:1px solid var(--linea)}
+#wk-biblio .a{color:var(--senda);font-weight:700;font-variant-numeric:tabular-nums}
+#wk-biblio a{display:block;color:var(--enlace);font-size:1.05rem;font-weight:600;text-decoration:none;margin:2px 0 4px;overflow-wrap:anywhere}
+#wk-biblio a:hover,#wk-biblio a:focus-visible{text-decoration:underline}
+#wk-biblio .autor{font-size:.82rem;font-weight:700}
+#wk-biblio .fuente{display:block;color:var(--suave);font-size:.86rem}
+@media(max-width:520px){#wk-biblio li{grid-template-columns:1fr;gap:4px}}
+#wk-biblio [hidden]{display:none!important}
+#wk-biblio .wk-buscar{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-bottom:28px}
+#wk-biblio .wk-buscar label{display:flex;flex-direction:column;gap:4px;font-size:.85rem;font-weight:700;flex:1 1 180px}
+#wk-biblio .wk-buscar label:first-child{flex:0 1 120px}
+#wk-biblio .wk-buscar input,#wk-biblio .wk-buscar select,#wk-biblio .wk-buscar button{font:inherit;font-size:1rem;height:42px;padding:0 10px;border-radius:6px;border:1px solid var(--linea);background:#fff;color:#14252b}
+#wk-biblio .wk-buscar button{cursor:pointer;font-weight:600}
+#wk-biblio .wk-total{margin:0;flex-basis:100%;font-size:.86rem;color:var(--suave)}
+#wk-biblio li::before,#wk-biblio li::marker{content:none}
+#wk-biblio *{box-sizing:border-box}
+#wk-biblio select{appearance:auto;width:100%;margin:0;line-height:normal}
+#wk-biblio input{width:100%;margin:0;line-height:normal}
+#wk-biblio .wk-buscar button{width:auto;margin:0;line-height:normal;box-shadow:none;text-transform:none}</style><script>(function () {
+  var raiz = document.getElementById("wk-biblio");
+  if (!raiz) return; // por si el script se carga en otras páginas
+  // El buscador se crea aquí para que el editor no pueda alterarlo
+  var caja = document.createElement("div");
+  caja.className = "wk-buscar";
+  caja.setAttribute("role", "search");
+  caja.innerHTML = '<label>Año<select class="wk-anio"><option value="">Todos</option></select></label>' +
+    '<label>Autor<input type="search" class="wk-autor" placeholder="Ej.: Moscoso"></label>' +
+    '<label>Palabras clave<input type="search" class="wk-clave" placeholder="Ej.: inventario Andalucía"></label>' +
+    '<button type="button" class="wk-limpiar">Borrar filtros</button>' +
+    '<p class="wk-total" aria-live="polite"></p>';
+  raiz.insertBefore(caja, raiz.firstChild);
+  var anio = raiz.querySelector(".wk-anio");
+  var autor = raiz.querySelector(".wk-autor");
+  var clave = raiz.querySelector(".wk-clave");
+  var total = raiz.querySelector(".wk-total");
+  var fichas = Array.prototype.slice.call(raiz.querySelectorAll("li"));
+
+  // Ignora mayúsculas y tildes
+  function normal(t) {
+    return t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  }
+  // Todas las palabras escritas deben aparecer en el texto
+  function contiene(texto, busqueda) {
+    return normal(busqueda).split(/\s+/).every(function (p) { return texto.indexOf(p) !== -1; });
+  }
+  function texto(li, selector) {
+    return normal(Array.prototype.map.call(li.querySelectorAll(selector), function (e) { return e.textContent; }).join(" "));
+  }
+
+  fichas.map(function (li) { return li.querySelector(".a").textContent; })
+    .filter(function (a, i, lista) { return lista.indexOf(a) === i; })
+    .sort().reverse()
+    .forEach(function (a) { anio.add(new Option(a, a)); });
+
+  function filtrar() {
+    var n = 0;
+    fichas.forEach(function (li) {
+      var ver = (!anio.value || li.querySelector(".a").textContent === anio.value) &&
+                contiene(texto(li, ".autor"), autor.value) &&
+                contiene(texto(li, "a, .fuente"), clave.value);
+      li.hidden = !ver;
+      if (ver) n++;
+    });
+    // Oculta el título de una sección sin resultados
+    Array.prototype.forEach.call(raiz.querySelectorAll("ul"), function (ul) {
+      var vacia = !ul.querySelector("li:not([hidden])");
+      ul.hidden = vacia;
+      ul.previousElementSibling.hidden = vacia;
+    });
+    total.textContent = n === 0 ? "No hay resultados. Prueba con otros términos o borra los filtros."
+      : n + (n === 1 ? " resultado" : " resultados");
+  }
+
+  anio.addEventListener("change", filtrar);
+  autor.addEventListener("input", filtrar);
+  clave.addEventListener("input", filtrar);
+  raiz.querySelector(".wk-limpiar").addEventListener("click", function () {
+    anio.value = autor.value = clave.value = "";
+    filtrar();
+  });
+  filtrar();
+})();</script></body></html>
