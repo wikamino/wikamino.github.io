@@ -379,4 +379,98 @@
     pintar();
   });
   pintar();
+})();</script><style>#wk-inventarios{max-width:900px;margin:0 auto;color:#ffffff;text-align:left;line-height:1.6}
+#wk-inventarios *{box-sizing:border-box}
+#wk-inventarios h2{color:#a9cf38 !important;font-size:1.5rem;margin:40px 0 10px}
+#wk-inventarios h2:first-child{margin-top:0}
+#wk-inventarios .wk-intro{color:#ffffff;margin:0 0 18px}
+
+/* Botones de municipios */
+#wk-inventarios ul.wk-tarjetas-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;list-style:none;margin:0;padding:0}
+#wk-inventarios ul.wk-tarjetas-grid>li{width:230px;max-width:100%;height:58px;margin:0;padding:0}
+#wk-inventarios ul.wk-tarjetas-grid>li::before,#wk-inventarios ul.wk-tarjetas-grid>li::marker{content:none}
+/* font-size:0 oculta la descripción */
+#wk-inventarios ul.wk-tarjetas-grid a{display:flex;align-items:center;justify-content:center;width:100%;height:100%;padding:0 14px;font-size:0 !important;background:#e8c85e;border:0;border-radius:8px;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,.35);transition:transform .2s,background .2s}
+#wk-inventarios ul.wk-tarjetas-grid a:hover,#wk-inventarios ul.wk-tarjetas-grid a:focus-visible{background:#f2d57a;transform:translateY(-3px)}
+#wk-inventarios .wk-enlace-cabecera{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-width:0;margin:0}
+#wk-inventarios .wk-enlace-cabecera strong{min-width:0;overflow:hidden;white-space:nowrap;color:#2b2a2a !important;font-size:16px;line-height:1.4}
+#wk-inventarios .wk-icono{flex:0 0 auto;width:18px;height:18px;color:#2b2a2a}
+
+/* Fases de la metodología */
+#wk-inventarios ol.wk-fases-lista{list-style:none;margin:0;padding:0}
+#wk-inventarios ol.wk-fases-lista>li{margin:0 0 14px;padding:18px 20px;background:#4c4847;border:1px solid #625c5a;border-left:4px solid #a9cf38;border-radius:8px}
+#wk-inventarios ol.wk-fases-lista>li::before,#wk-inventarios ol.wk-fases-lista>li::marker{content:none}
+#wk-inventarios ol.wk-fases-lista>li>strong{display:block;color:#f2b06d;font-size:1.05rem;line-height:1.35}
+#wk-inventarios ol.wk-fases-lista ul{list-style:disc;margin:10px 0 0;padding-left:20px}
+#wk-inventarios ol.wk-fases-lista ul li{color:#ffffff;font-size:.9rem;margin:0 0 8px;padding:0}
+#wk-inventarios ol.wk-fases-lista ul li::marker{color:#e8c85e}
+#wk-inventarios ol.wk-fases-lista ul strong{color:#e8c85e}</style><script>(function () {
+  var nombres = document.querySelectorAll("#wk-inventarios .wk-enlace-cabecera strong");
+  function ajustar() {
+    Array.prototype.forEach.call(nombres, function (n) {
+      var tam = 16;
+      n.style.fontSize = tam + "px";
+      // Reduce la letra hasta que el nombre quepa en una línea
+      while (n.scrollWidth > n.clientWidth && tam > 11) {
+        n.style.fontSize = --tam + "px";
+      }
+    });
+  }
+  ajustar();
+  window.addEventListener("load", ajustar);
+  window.addEventListener("resize", ajustar);
+})();</script><style>/* Botón del visor */
+a[href*="wikamino-maps/visor_"]{display:inline-block !important;background:#2d6a4f !important;border:1px solid #52b788 !important;border-radius:5px !important;color:#ffffff !important;padding:10px 22px !important;font-size:1rem !important;font-weight:500 !important;text-decoration:none !important;box-shadow:none;transition:background .15s ease}
+a[href*="wikamino-maps/visor_"]:hover,a[href*="wikamino-maps/visor_"]:focus-visible{background:#40916c !important}
+
+/* Título */
+.wk-camino-titulo{color:#a9cf38;font-family:inherit;font-size:1.5rem;font-weight:700;letter-spacing:normal;line-height:1.3;text-align:center}
+
+/* Buscador */
+.wk-buscar-camino{max-width:420px;margin:0 auto 22px}
+.wk-buscar-camino input{width:100%;height:42px;margin:0;padding:0 12px;box-sizing:border-box;font:inherit;font-size:1rem;background:#ffffff;color:#2b2a2a;border:1px solid #625c5a;border-radius:6px}
+.wk-buscar-camino p{margin:8px 0 0;color:#ffffff;font-size:.85rem;text-align:center}
+
+/* Tarjetas, con o sin enlace */
+.caminos-grid{display:grid !important;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr)) !important;gap:16px !important}
+.caminos-grid .camino-card{display:flex !important;flex-direction:column;margin:0;padding:0;overflow:hidden;background:#4c4847 !important;border:2px solid #e8c85e !important;border-radius:10px;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,.25);transition:transform .2s,border-color .2s}
+.caminos-grid .camino-card[hidden]{display:none !important}
+.caminos-grid a.camino-card:hover,.caminos-grid a.camino-card:focus-visible{transform:translateY(-3px);border-color:#a9cf38 !important}
+.caminos-grid .camino-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;margin:0;border-radius:0}
+.caminos-grid .camino-card .camino-card-title{display:flex;flex:1;align-items:center;justify-content:center;margin:0;padding:12px;color:#e8c85e !important;font-family:inherit;font-size:.95rem !important;letter-spacing:normal;line-height:1.35;text-align:center}
+.caminos-grid .camino-card .wk-sin-ficha{margin:0 12px 12px;padding:6px;border:1px dashed #8a8280;border-radius:6px;color:#ffffff;font-size:.75rem;text-align:center}</style><script>(function () {
+  var rejilla = document.querySelector(".caminos-grid");
+  if (!rejilla) return; // en otras páginas no hace nada
+
+  // Deja el título con la letra de la web
+  Array.prototype.forEach.call(document.querySelectorAll("p"), function (p) {
+    var texto = p.textContent.trim();
+    if (texto.indexOf("Propuesta de Catálogo de Caminos") !== 0) return;
+    p.textContent = texto;
+    p.classList.add("wk-camino-titulo");
+  });
+
+  var caja = document.createElement("div");
+  caja.className = "wk-buscar-camino";
+  caja.innerHTML = '<input type="search" placeholder="Buscar un camino..." aria-label="Buscar un camino"><p aria-live="polite"></p>';
+  rejilla.parentNode.insertBefore(caja, rejilla);
+
+  var campo = caja.querySelector("input"), total = caja.querySelector("p");
+  var tarjetas = rejilla.querySelectorAll(".camino-card");
+
+  function normal(t) {
+    return t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  }
+  function filtrar() {
+    var busqueda = normal(campo.value.trim()), n = 0;
+    Array.prototype.forEach.call(tarjetas, function (t) {
+      var nombre = t.querySelector(".camino-card-title") || t;
+      var ver = normal(nombre.textContent).indexOf(busqueda) !== -1;
+      t.hidden = !ver;
+      if (ver) n++;
+    });
+    total.textContent = n === 0 ? "No hay caminos con ese nombre." : n + (n === 1 ? " camino" : " caminos");
+  }
+  campo.addEventListener("input", filtrar);
+  filtrar();
 })();</script></body></html>
